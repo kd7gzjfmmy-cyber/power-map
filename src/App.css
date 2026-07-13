@@ -1,0 +1,684 @@
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #000;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}
+
+
+
+.space {
+
+  width:100vw;
+
+  height:100vh;
+
+  position:relative;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+}
+
+
+
+
+
+
+
+/* =========================
+   국가 설명창
+   왼쪽 위
+========================= */
+
+
+.country-profile {
+
+
+  position:fixed;
+
+
+  left:30px;
+
+
+  top:30px;
+
+
+
+  width:340px;
+
+
+
+  max-height:32vh;
+
+
+
+  overflow-y:auto;
+
+
+
+  padding:22px;
+
+
+
+  background:
+
+  rgba(0,0,0,0.85);
+
+
+
+  border:
+
+  1px solid rgba(255,255,255,0.25);
+
+
+
+  border-radius:18px;
+
+
+
+  z-index:30;
+
+
+
+  color:white;
+
+
+}
+
+
+
+.country-profile h2 {
+
+
+  margin-top:0;
+
+
+  margin-bottom:15px;
+
+
+  color:white;
+
+
+}
+
+
+
+.country-profile p {
+
+
+  margin:10px 0;
+
+
+  line-height:1.6;
+
+
+  color:white;
+
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+   오른쪽 뉴스 목록
+========================= */
+
+
+.news-panel {
+
+
+  position:fixed;
+
+
+  right:30px;
+
+
+  top:30px;
+
+
+
+  width:360px;
+
+
+
+  height:75vh;
+
+
+
+  overflow-y:auto;
+
+
+
+  padding:20px;
+
+
+
+  background:
+
+  rgba(0,0,0,0.75);
+
+
+
+  border-radius:18px;
+
+
+
+  border:
+
+  1px solid rgba(255,255,255,0.25);
+
+
+
+  z-index:20;
+
+
+
+  color:white;
+
+
+}
+
+
+
+
+.news-panel h2 {
+
+
+  margin-top:0;
+
+
+  color:white;
+
+
+}
+
+
+
+
+
+
+
+.news-card {
+
+
+  padding:18px;
+
+
+  margin-bottom:18px;
+
+
+
+  background:
+
+  rgba(255,255,255,0.12);
+
+
+
+  border-radius:15px;
+
+
+
+  border:
+
+  1px solid rgba(255,255,255,0.2);
+
+
+
+  cursor:pointer;
+
+
+
+  color:white;
+
+
+}
+
+
+
+
+.news-card:hover {
+
+
+  background:
+
+  rgba(255,255,255,0.25);
+
+
+}
+
+
+
+
+.news-card span {
+
+
+  color:white;
+
+
+  font-size:12px;
+
+
+}
+
+
+
+
+.news-card h3 {
+
+
+  margin:12px 0;
+
+
+  color:white;
+
+
+}
+
+
+
+
+.news-card p {
+
+
+  color:white;
+
+
+  line-height:1.6;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* =========================
+   선택 기사 상세
+   왼쪽 아래
+========================= */
+
+
+.selected-news {
+
+
+  position:fixed;
+
+
+  left:30px;
+
+
+  bottom:90px;
+
+
+
+  width:340px;
+
+
+
+  max-height:38vh;
+
+
+
+  overflow-y:auto;
+
+
+
+  padding:22px;
+
+
+
+  background:
+
+  rgba(0,0,0,0.85);
+
+
+
+  border:
+
+  1px solid rgba(255,255,255,0.25);
+
+
+
+  border-radius:18px;
+
+
+
+  z-index:35;
+
+
+
+  color:white;
+
+
+}
+
+
+
+
+
+.selected-news h2 {
+
+
+  margin-top:0;
+
+
+  color:white;
+
+
+}
+
+
+
+
+
+.selected-news p {
+
+
+  margin:10px 0;
+
+
+  line-height:1.6;
+
+
+  color:white;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* =========================
+   관계 유형
+   하단 중앙 가로
+========================= */
+
+
+.legend {
+
+
+  position:fixed;
+
+
+  left:50%;
+
+
+  bottom:20px;
+
+
+  transform:translateX(-50%);
+
+
+
+  display:flex;
+
+
+
+  align-items:center;
+
+
+
+  gap:20px;
+
+
+
+  padding:12px 25px;
+
+
+
+  background:
+
+  rgba(0,0,0,0.8);
+
+
+
+  border-radius:15px;
+
+
+
+  border:
+
+  1px solid rgba(255,255,255,0.25);
+
+
+
+  z-index:50;
+
+
+
+  color:white;
+
+
+}
+
+
+
+
+
+.legend h3 {
+
+
+  margin:0 10px 0 0;
+
+
+  font-size:15px;
+
+
+}
+
+
+
+
+
+.legend p {
+
+
+  margin:0;
+
+
+  font-size:13px;
+
+
+  white-space:nowrap;
+
+
+}
+
+
+
+
+.tech {
+
+  color:cyan;
+
+}
+
+
+.military {
+
+  color:red;
+
+}
+
+
+.energy {
+
+  color:gold;
+
+}
+
+
+.cooperation {
+
+  color:lime;
+
+}
+
+
+
+
+
+
+
+
+
+/* =========================
+   스크롤바
+========================= */
+
+
+.news-panel::-webkit-scrollbar,
+
+.country-profile::-webkit-scrollbar,
+
+.selected-news::-webkit-scrollbar {
+
+
+  width:7px;
+
+
+}
+
+
+
+
+.news-panel::-webkit-scrollbar-thumb,
+
+.country-profile::-webkit-scrollbar-thumb,
+
+.selected-news::-webkit-scrollbar-thumb {
+
+
+  background:
+
+  rgba(255,255,255,0.4);
+
+
+
+  border-radius:10px;
+
+
+}
+.relation-legend {
+
+  position: fixed;
+
+  bottom: 20px;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+
+  display: flex;
+
+  flex-direction: row;
+
+  justify-content: center;
+
+  align-items: center;
+
+
+  gap: 30px;
+
+
+  padding: 12px 25px;
+
+
+  background: rgba(0,0,0,0.75);
+
+
+  border-radius: 15px;
+
+
+  color:white;
+
+
+}
+
+
+.legend-item {
+
+  display:flex;
+
+  align-items:center;
+
+  gap:8px;
+
+}
+
+
+.legend-color {
+
+  width:15px;
+
+  height:15px;
+
+  border-radius:50%;
+
+}
+
+
+.conflict {
+
+  background:red;
+
+}
+
+
+.competition {
+
+  background:purple;
+
+}
+
+
+.cooperation {
+
+  background:cyan;
+
+}
+
+
+.economy {
+
+  background:green;
+
+}
+
+
+.relation {
+
+  background:yellow;
+
+}
